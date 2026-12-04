@@ -21,7 +21,9 @@ export function CartDrawer({ open, onClose }: CartDrawerProps) {
 
     const lines = cart.map((item) => {
       const addonsTotal = item.selectedAddons.reduce((s, a) => s + a.price, 0)
-      const unitTotal = item.product.price + addonsTotal
+      const unitBase =
+        item.product.isPromo && item.product.promoPrice ? item.product.promoPrice : item.product.price
+      const unitTotal = unitBase + addonsTotal
       const addonsText =
         item.selectedAddons.length > 0 ? ` (+ ${item.selectedAddons.map((a) => a.name).join(', ')})` : ''
       const commentText = item.comment ? `\n   Nota: ${item.comment}` : ''

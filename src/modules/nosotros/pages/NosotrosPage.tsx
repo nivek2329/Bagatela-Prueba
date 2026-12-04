@@ -26,7 +26,7 @@ export default function NosotrosPage() {
       <h1 className="mt-2 text-4xl font-extrabold">Sobre La Bagatela Café</h1>
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
         Nacimos con una idea sencilla: que sentarse a comer bien no tenga que ser un lujo lejano ni un trámite frío.
-        En Bagatela combinamos panadería de masa madre, sabores colombianos y hospitalidad cercana en el corazón de Bogotá.
+        En Bagatela combinamos panadería de masa madre, sabores colombianos y hospitalidad cercana en el corazón de Zipaquirá.
       </p>
 
       <div className="mt-8 grid gap-6 sm:grid-cols-3">

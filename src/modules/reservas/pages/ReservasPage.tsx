@@ -5,7 +5,7 @@ export default function ReservasPage() {
   const [nombre, setNombre] = useState('')
   const [personas, setPersonas] = useState('2')
   const [fecha, setFecha] = useState('')
-  const [hora, setHora] = useState('19:30')
+  const [hora, setHora] = useState('10:00')
   const [confirmado, setConfirmado] = useState(false)
 
   const handleSubmit = (e: FormEvent) => {
@@ -19,7 +19,7 @@ export default function ReservasPage() {
       <p className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--accent-primary)]">Tu mesa en Bagatela</p>
       <h1 className="mt-2 text-4xl font-extrabold">Reservas</h1>
       <p className="mt-2 text-sm text-[var(--text-secondary)]">
-        Reserva en menos de un minuto para desayunos, almuerzos o cenas.
+        Reserva en menos de un minuto para desayunos, tardes de café o momentos especiales.
       </p>
 
       {confirmado ? (

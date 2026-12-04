@@ -16,7 +16,7 @@ export const BUSINESS_INFO = {
   phoneDisplay: '+57 313 404 6406',
   links: {
     whatsappDirect:
-      'https://api.whatsapp.com/send?phone=573134046406&text=%F0%9F%91%8B+Hola%2C+vengo+de+http%3A%2F%2Fbagatela.ola.click%0ADeseo+realizar+el+siguiente+pedido%3A%0A',
+      'https://api.whatsapp.com/send?phone=573134046406&text=%F0%9F%91%8B+Hola%2C+vengo+de+la+web+de+La+Bagatela+Caf%C3%A9%0ADeseo+realizar+el+siguiente+pedido%3A%0A',
     instagram: 'https://www.instagram.com/labagatelazipaquira/',
     instagramHandle: '@labagatelazipaquira',
     tiktok: 'https://www.tiktok.com/@bagatela09',
@@ -34,6 +34,6 @@ export const BUSINESS_INFO = {
 }
 
 export function buildWhatsAppOrderUrl(details: string): string {
-  const baseText = `👋 Hola, vengo de http://bagatela.ola.click\nDeseo realizar el siguiente pedido:\n\n${details}`
+  const baseText = `👋 Hola, vengo de la web de La Bagatela Café\nDeseo realizar el siguiente pedido:\n\n${details}`
   return `https://api.whatsapp.com/send?phone=573134046406&text=${encodeURIComponent(baseText)}`
 }

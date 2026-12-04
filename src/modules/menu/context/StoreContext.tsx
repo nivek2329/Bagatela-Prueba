@@ -79,7 +79,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [products, setProducts] = useState<MenuItem[]>(() => {
     try {
       const raw = localStorage.getItem(PRODUCTS_KEY)
-      return raw ? (JSON.parse(raw) as MenuItem[]) : MENU_ITEMS
+      if (!raw) return MENU_ITEMS
+      const parsed = JSON.parse(raw) as MenuItem[]
+      return parsed.map((p) =>
+        String(p.category) === 'americano' ? { ...p, category: 'Americano' } : p,
+      )
     } catch {
       return MENU_ITEMS
     }

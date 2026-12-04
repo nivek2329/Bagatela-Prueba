@@ -12,7 +12,7 @@ const MOMENTS = [
     step: '01',
     tab: 'Mañanas de masa madre',
     title: 'Fermentación lenta y desayuno completo',
-    copy: 'Empezamos el día horneando hogazas de 36 horas para servir tostadas con aguacate, huevos al gusto y changua tradicional bogotana.',
+    copy: 'Empezamos el día horneando hogazas de 36 horas para servir tostadas con aguacate, huevos al gusto y changua tradicional.',
     pairing: 'Maridaje sugerido: Clásico de masa madre + Smoothie natural',
     productId: 'clasico-masa-madre',
   },
