@@ -1,5 +1,5 @@
 export const MENU_CATEGORIES = [
-  'americano',
+  'Americano',
   'Bebidas con yogurt griego',
   'Acompañamientos',
   'Bebidas calientes',
@@ -56,7 +56,7 @@ export const MENU_ITEMS: MenuItem[] = [
   {
     id: 'clasico-masa-madre',
     name: 'Clásico de masa madre',
-    category: 'americano',
+    category: 'Americano',
     price: 17800,
     description: 'Tostada artesanal de masa madre con queso fundido, tomate asado, aguacate en láminas y huevo frito.',
     image: '/images/menu/clasico-masa-madre.png',
@@ -69,7 +69,7 @@ export const MENU_ITEMS: MenuItem[] = [
   {
     id: 'bowl-griego',
     name: 'Bowl Griego',
-    category: 'americano',
+    category: 'Americano',
     price: 18500,
     description: 'Yogur griego cremoso con fresas frescas, arándanos, banano, granola crocante y coulis de frutos rojos.',
     image: '/images/menu/bowl-griego.png',
@@ -85,7 +85,7 @@ export const MENU_ITEMS: MenuItem[] = [
   {
     id: 'huevos-tortilla',
     name: 'Huevos tortilla',
-    category: 'americano',
+    category: 'Americano',
     price: 16500,
     description: 'Tortilla esponjosa de huevos frescos al sartén con hierbas de la casa y acompañamiento de panadería.',
     image: '/images/menu/huevos-tortilla.png',
@@ -96,7 +96,7 @@ export const MENU_ITEMS: MenuItem[] = [
   {
     id: 'changua',
     name: 'Changua',
-    category: 'americano',
+    category: 'Americano',
     price: 14500,
     description: 'Caldo en leche integrada de huevo, queso, almojábana y tostada de masa madre.',
     image: '/images/menu/changua.png',

@@ -9,7 +9,7 @@ const ESPECIALIDADES = [
     reviews: 'Horno diario',
     image: '/images/menu/clasico-masa-madre.png',
     alt: 'Clásico de masa madre',
-    cat: 'americano',
+    cat: 'Americano',
   },
   {
     title: 'Waffles de la casa',

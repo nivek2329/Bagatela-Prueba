@@ -22,7 +22,7 @@ type FilterKey = 'Todas' | 'Promociones' | MenuCategory
 function getCategoryIcon(cat: FilterKey) {
   if (cat === 'Todas') return LayoutGrid
   if (cat === 'Promociones') return Sparkles
-  if (cat === 'americano' || cat === 'Acompañamientos') return Utensils
+  if (cat === 'Americano' || cat === 'Acompañamientos') return Utensils
   if (cat.includes('Waffles')) return Flame
   if (cat === 'Panadería Artesanal') return Croissant
   if (cat === 'Postres' || cat.includes('cookies')) return Cookie
