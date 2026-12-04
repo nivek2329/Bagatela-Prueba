@@ -10,6 +10,7 @@ import { InfoModal } from './InfoModal'
 const LINKS = [
   { to: '/', label: 'Inicio' },
   { to: '/menu', label: 'Carta' },
+  { to: '/pedidos', label: 'Mis pedidos' },
   { to: '/reservas', label: 'Reservas' },
   { to: '/nosotros', label: 'Nuestra cocina' },
 ]

@@ -6,6 +6,7 @@ import { Navbar } from '@/modules/core/components/Navbar'
 import LandingPage from '@/modules/landing/pages/LandingPage'
 import MenuPage from '@/modules/menu/pages/MenuPage'
 import NosotrosPage from '@/modules/nosotros/pages/NosotrosPage'
+import PedidosPage from '@/modules/pedidos/pages/PedidosPage'
 import ReservasPage from '@/modules/reservas/pages/ReservasPage'
 
 function AppLayout() {
@@ -26,6 +27,7 @@ export const router = createBrowserRouter([
     children: [
       { path: '/', element: <LandingPage /> },
       { path: '/menu', element: <MenuPage /> },
+      { path: '/pedidos', element: <PedidosPage /> },
       { path: '/reservas', element: <ReservasPage /> },
       { path: '/nosotros', element: <NosotrosPage /> },
       { path: '/ingresar', element: <LoginPage /> },
