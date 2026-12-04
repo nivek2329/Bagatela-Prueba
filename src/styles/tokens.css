@@ -1,0 +1,40 @@
+:root,
+html[data-theme='light'] {
+  --bg-page: #fdf5f2;
+  --bg-canvas: #fdf5f2;
+  --bg-surface: rgba(252, 226, 232, 0.88);
+  --bg-surface-strong: #ffffff;
+  --bg-header: rgba(249, 212, 222, 0.9);
+  --bg-image: url('/images/bg/bagatela-day-bg.jpg');
+  --bg-scrim: linear-gradient(180deg, rgba(253, 245, 242, 0.68) 0%, rgba(252, 236, 240, 0.82) 100%);
+  --text-primary: #3b1722;
+  --text-secondary: #6d4652;
+  --border-subtle: rgba(214, 69, 121, 0.22);
+  --card-glow: 0 16px 40px rgba(155, 48, 86, 0.12);
+  --accent-primary: #d64579;
+  --accent-primary-hover: #be3467;
+  --accent-warm: #d99b43;
+  --tone-olive: #4a6b4d;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+}
+
+html[data-theme='dark'] {
+  --bg-page: #0e101f;
+  --bg-canvas: #0e101f;
+  --bg-surface: rgba(30, 22, 36, 0.82);
+  --bg-surface-strong: #23182b;
+  --bg-header: rgba(18, 17, 32, 0.88);
+  --bg-image: url('/images/bg/bagatela-night-bg.jpg');
+  --bg-scrim: linear-gradient(180deg, rgba(12, 13, 26, 0.64) 0%, rgba(14, 15, 30, 0.82) 100%);
+  --text-primary: #fff5f8;
+  --text-secondary: #cbb9c4;
+  --border-subtle: rgba(255, 79, 154, 0.42);
+  --card-glow: 0 0 32px rgba(255, 59, 141, 0.18), 0 18px 42px rgba(0, 0, 0, 0.45);
+  --accent-primary: #ff3b8d;
+  --accent-primary-hover: #ff5ba0;
+  --accent-warm: #ff7ab2;
+  --tone-olive: #7aa67e;
+}
